@@ -295,4 +295,32 @@ const certificates = {
     module: "		LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
     examDate: "	11 Dec 2025 "
           },
+      "GR838151621MH": {
+    firstName: " MUHAMMAD SAMEED UL",
+    lastName: "	HAQ ",
+    certificateType: "	LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
+    module: "		LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
+    examDate: "	11 Jan 2025 "
+          },
+   "GR838151622MH": {
+    firstName: " MUHAMMAD SAMEED UL ",
+    lastName: "	HAQ ",
+    certificateType: "LanguageCert Level 1 Certificate in ESOL International (Listening, Reading, Writing, Speaking) (Communicator B2)",
+    module: "LanguageCert ESOL Β2 International LRWS",
+    examDate: "	22 Jan 2025 "
+         },
+       "GR838161621MH": {
+    firstName: " MUHAMMAD ",
+    lastName: "	HAMID ",
+    certificateType: "	LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
+    module: "		LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
+    examDate: "	11 Jan 2025 "
+          },
+         "GR838161621MH": {
+    firstName: " MUHAMMAD ",
+    lastName: "	HAMID ",
+    certificateType: "LanguageCert Level 1 Certificate in ESOL International (Listening, Reading, Writing, Speaking) (Communicator B2)",
+    module: "LanguageCert ESOL Β2 International LRWS",
+    examDate: "	22 Jan 2025 "
+          },
   };
