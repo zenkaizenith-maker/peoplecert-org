@@ -323,4 +323,17 @@ const certificates = {
     module: "LanguageCert ESOL Β2 International LRWS",
     examDate: "	22 Jan 2025 "
           },
+      "GR838141621DK": {
+    firstName: " DAWOOD ",
+    lastName: "	KHAN ",
+    certificateType: "	LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
+    module: "		LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
+    examDate: "	11 Jan 2025 "
+          },
+    "GR838141622DK": {
+    firstName: " DAWOOD ",
+    lastName: "	KHAN ",
+    certificateType: "LanguageCert Level 1 Certificate in ESOL International (Listening, Reading, Writing, Speaking) (Communicator B2)",
+    module: "LanguageCert ESOL Β2 International LRWS",
+    examDate: "	22 Jan 2025 "
   };
