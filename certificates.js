@@ -336,6 +336,35 @@ const certificates = {
     certificateType: "LanguageCert Level 1 Certificate in ESOL International (Listening, Reading, Writing, Speaking) (Communicator B2)",
     module: "LanguageCert ESOL Β2 International LRWS",
     examDate: "	22 Jan 2025 "
-          }    
+          },
+   "GR838141722SH": {
+    firstName: " SHEHZAD ",
+    lastName: "	KHAN ",
+    certificateType: "LanguageCert Level 1 Certificate in ESOL International (Listening, Reading, Writing, Speaking) (Communicator B2)",
+    module: "LanguageCert ESOL Β2 International LRWS",
+    examDate: "	08 Feb 2025 "
+          },
+       "GR838141723SH": {
+    firstName: " SHEHZAD ",
+    lastName: "	KHAN ",
+    certificateType: "	LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
+    module: "		LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
+    examDate: "	18 Feb 2025 "
+          },
+
+     "GR838141822QU": {
+    firstName: " QAZI UBAID ",
+    lastName: "	ULLAH ",
+    certificateType: "LanguageCert Level 1 Certificate in ESOL International (Listening, Reading, Writing, Speaking) (Communicator B2)",
+    module: "LanguageCert ESOL Β2 International LRWS",
+    examDate: "	05 Feb 2025 "
+          },
+         "GR838141822QU": {
+    firstName: " QAZI UBAID ",
+    lastName: "	ULLAH ",
+    certificateType: "	LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
+    module: "		LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
+    examDate: "	16 Feb 2025 "
+          }
     };
 
