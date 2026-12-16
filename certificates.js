@@ -353,13 +353,13 @@ const certificates = {
           },
 
      "GR838141822QU": {
-    firstName: " QAZI UBAID ",
-    lastName: "	ULLAH ",
+    firstName: "QAZI UBAID",
+    lastName: "ULLAH",
     certificateType: "LanguageCert Level 1 Certificate in ESOL International (Listening, Reading, Writing, Speaking) (Communicator B2)",
     module: "LanguageCert ESOL Β2 International LRWS",
-    examDate: "	05 Feb 2025 "
+    examDate: "05 Feb 2025"
           },
-         "GR838141822QU": {
+         "GR838141823QU": {
     firstName: " QAZI UBAID ",
     lastName: "	ULLAH ",
     certificateType: "	LanguageCert Level 1 Certificate in ESOL International (Speaking) (Communicator B2)",
